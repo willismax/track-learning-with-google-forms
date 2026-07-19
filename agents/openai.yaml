@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google 表單學習追蹤"
+  short_description: "建立多日表單、學習軌跡、QR Code 與 AI 回饋"
+  default_prompt: "Use $track-learning-with-google-forms to build a reusable multi-session learning tracker from the course files in this folder."
